@@ -6,7 +6,7 @@
 
 项目同步、产品评审或访谈时，Meeting Crew 把发言实时整理成带时间戳的转写。遇到需要追问的地方，可以一边看转写，一边向 AI 提问。散会后可以回看纪要，也可以导出录音和逐字记录。
 
-[安装与版本说明](https://github.com/Violet-Amethyst/meeting-crew/releases/tag/v0.8.1) · [首次配置图解](https://github.com/Violet-Amethyst/meeting-crew#首次配置) · [English](README.en.md)
+[安装与版本说明](https://github.com/amethyst-cosmos/meeting-crew/releases/tag/v0.8.1) · [首次配置图解](https://github.com/amethyst-cosmos/meeting-crew#首次配置) · [English](README.en.md)
 
 ## 从开会到回看
 
@@ -49,7 +49,7 @@
 使用 DeepSeek Harness 的 `dsh` 命令。公开预览版建议使用 DSH Web `0.2.2-rc.5`。上一版在 `0.2.3-alpha.3` 验证了安装和会议入口。清单声明 DSH 范围 `>=0.2.1-rc.2 <0.3.0`，宿主升级后应按下文重新验证。插件包已包含构建产物。
 
 ```sh
-dsh plugin --profile web add https://github.com/Violet-Amethyst/meeting-crew/releases/download/v0.8.1/dsh-meeting-mode-0.8.1.tgz
+dsh plugin --profile web add https://github.com/amethyst-cosmos/meeting-crew/releases/download/v0.8.1/dsh-meeting-mode-0.8.1.tgz
 ```
 
 在 `mode/` 中运行 `node scripts/pack.mjs` 可在 `dist/` 生成本地安装包。Tauri 应用和 DSH Web 使用 `web` profile。安装时 pnpm 可能提示缺少由宿主提供的依赖。可从 DSH 的「插件」页停用或重新启用，宿主提示重启时按提示重启。卸载命令：
